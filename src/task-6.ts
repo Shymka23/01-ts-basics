@@ -9,3 +9,6 @@ const bool = getFirstElement<boolean>([true, false]); // тип: boolean
 
 // ✅ Правильний спосіб — явно задати об'єднаний тип:
 const mixed = getFirstElement<number | string | boolean>([1, "a", true]); // тип: number | string | boolean
+
+// Демонстрація результатів типізованих викликів.
+console.log(num, str, bool, mixed);
